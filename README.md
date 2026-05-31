@@ -33,15 +33,16 @@ http://127.0.0.1:8765
 
 Useful Make commands:
 
-```bash
-make help
-make doctor
-make web
-make web-open
-make test
-make install-transcribe
-make clean
-```
+| Command | When to use it | What it does |
+| --- | --- | --- |
+| `make help` | When you forget how to run the app. | Prints a Chinese usage guide in the terminal. |
+| `make doctor` | When setup fails or you are on a new machine. | Checks whether Python is 3.11+. |
+| `make setup` | First time on a machine. | Creates `.venv`, installs the app, Web dependencies, and Playwright Chromium. |
+| `make web` | Daily product entry. | Starts the local Web console at `http://127.0.0.1:8765`. |
+| `make web-open` | Same as `make web`, but more convenient. | Starts the Web console and tries to open the browser. |
+| `make test` | Before pushing code changes. | Runs compile checks and automated tests. Normal product use does not require it. |
+| `make install-transcribe` | Only if you need local Whisper transcription. | Installs `faster-whisper`; this can be large and slow. |
+| `make clean` | When caches get messy. | Removes Python/test caches and `.DS_Store`; it does not delete videos, `.env`, or the database. |
 
 On a machine where `python3` is not Python 3.11+, install Python 3.11 first, then run:
 
