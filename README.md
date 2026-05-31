@@ -14,7 +14,44 @@ V1 scope:
 - Builds a creator-specific multi-turn agent with traceable citations, long-term memory, and content planning helpers.
 - Uses DeepSeek first and GLM as fallback through OpenAI-compatible chat APIs.
 
-## Setup
+## Local Web Setup
+
+Recommended local setup:
+
+```bash
+make setup
+cp .env.example .env
+# Fill API keys in .env, then start:
+make web
+```
+
+Open:
+
+```text
+http://127.0.0.1:8765
+```
+
+Useful Make commands:
+
+```bash
+make help
+make doctor
+make web
+make web-open
+make test
+make install-transcribe
+make clean
+```
+
+On a machine where `python3` is not Python 3.11+, install Python 3.11 first, then run:
+
+```bash
+make setup PYTHON=/path/to/python3.11
+```
+
+The default local data directory is `./data` when started through `make web`.
+
+## Manual Setup
 
 Install Python 3.11+, `uv`, and `ffmpeg`.
 
