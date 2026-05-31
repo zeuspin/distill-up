@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pycache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+!.env.example
+.cookies.json
+.vendor/
+
+# Optional local runtime data if DISTILL_UP_HOME points at the repo.
+data/
+media/
+exports/
+auth/
+browser/
+*.sqlite3
